@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "salesforce-ai-agents"
+version = "0.1.0"
+description = "An application that utilizes AI agents to communicate with Salesforce and Power BI for order statistics and reporting."
+authors = ["Your Name <your.email@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+requests = "^2.25.1"
+pandas = "^1.2.3"
+numpy = "^1.20.1"
+
+[tool.poetry.dev-dependencies]
+pytest = "^6.2.2"
+black = "^21.5b1"
+mypy = "^0.910"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
